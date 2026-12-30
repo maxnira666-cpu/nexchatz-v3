@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.{js,jsx,ts,tsx}'], theme:{extend:{colors:{nx:{bg:'#080711',panel:'#11101d',muted:'#9b98ad',purple:'#a855f7',blue:'#5b8cff'}},fontFamily:{sans:['DM Sans','sans-serif'],brand:['Space Grotesk','sans-serif']},boxShadow:{glow:'0 0 28px rgba(168,85,247,.22)'}}},plugins:[] }
